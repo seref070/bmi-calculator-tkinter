@@ -1,4 +1,5 @@
 import tkinter
+# BMI calculator
 
 window = tkinter.Tk()
 window.title("BMI Calculator")
